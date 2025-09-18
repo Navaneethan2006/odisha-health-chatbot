@@ -1,0 +1,14 @@
+{
+    "questions": [
+        {
+            "question": "Do you feel stressed? (Yes/No)",
+            "answer": "Yes",
+            "tip": "Try breathing exercises. Call 104 for help."
+        },
+        {
+            "question": "Do you have trouble sleeping? (Yes/No)",
+            "answer": "Yes",
+            "tip": "Maintain a routine. Seek professional help if persistent."
+        }
+    ]
+}

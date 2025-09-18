@@ -1,0 +1,19 @@
+{
+  "schemes": [
+    {
+      "name": "Biju Swasthya Kalyan Yojana",
+      "description": "Provides free healthcare up to Rs. 5 lakhs per family for secondary and tertiary care. Covers hospitalization, surgeries, and diagnostics.",
+      "eligibility": "All families in Odisha, priority to BPL families."
+    },
+    {
+      "name": "Mukhyamantri Swasthya Seva Mission",
+      "description": "Focuses on improving public health infrastructure, free medicines, and preventive care in rural areas.",
+      "eligibility": "Residents of Odisha, especially in rural and semi-urban areas."
+    },
+    {
+      "name": "Niramaya Scheme",
+      "description": "Free distribution of essential medicines in public health facilities.",
+      "eligibility": "All patients visiting government hospitals/PHCs."
+    }
+  ]
+}

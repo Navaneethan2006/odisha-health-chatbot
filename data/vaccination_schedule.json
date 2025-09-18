@@ -1,0 +1,28 @@
+{
+  "vaccinations": [
+    {
+      "vaccine": "COVID-19 Booster",
+      "schedule": "Available for 18+ at all PHCs. Next camp: Oct 1, 2025 in Bhubaneswar.",
+      "eligibility": "Adults with prior doses."
+    },
+    {
+      "vaccine": "Polio",
+      "schedule": "Birth, 6 weeks, 10 weeks, 14 weeks, and booster at 16-24 months.",
+      "eligibility": "Children under 5."
+    },
+    {
+      "vaccine": "Malaria Vaccine (Pilot in Odisha)",
+      "schedule": "Doses at 6, 7, 9, and 24 months in high-risk areas.",
+      "eligibility": "Children in endemic zones like Koraput."
+    },
+    {
+      "vaccine": "Japanese Encephalitis",
+      "schedule": "Two doses at 9-12 months and 16-24 months in endemic districts.",
+      "eligibility": "Children in high-risk areas."
+    }
+  ],
+  "health_camps": [
+    {"date": "Sep 20, 2025", "location": "Cuttack", "focus": "Dengue Awareness and Vaccination"},
+    {"date": "Oct 5, 2025", "location": "Bhubaneswar", "focus": "Cholera Prevention Camp"}
+  ]
+}

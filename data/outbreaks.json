@@ -1,0 +1,19 @@
+{
+  "outbreaks": [
+    {
+      "disease": "cholera",
+      "details": "Ongoing cholera outbreak in coastal districts (Jajpur, Cuttack, etc.). Reported June-July 2025. Symptoms: severe diarrhea, vomiting. Alert: Avoid contaminated water; seek immediate help if dehydrated.",
+      "date": "2025-06-18"
+    },
+    {
+      "disease": "diarrhea",
+      "details": "Acute diarrheal disease outbreak in urban areas. Over 1800 cases as of Feb 2025. High incidence in Bhubaneswar.",
+      "date": "2025-02-27"
+    },
+    {
+      "disease": "avian influenza",
+      "details": "Poultry deaths in Puri district (Aug 2025). Low human risk, but monitor fever/cough if exposed to birds.",
+      "date": "2025-08-01"
+    }
+  ]
+}

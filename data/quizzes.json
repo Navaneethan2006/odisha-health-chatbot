@@ -1,0 +1,14 @@
+{
+  "quizzes": [
+    {
+      "question": "How to prevent malaria?",
+      "options": ["A: Use mosquito nets", "B: Eat more sweets", "C: Avoid water"],
+      "answer": "A"
+    },
+    {
+      "question": "Best way to prevent cholera?",
+      "options": ["A: Drink boiled water", "B: Eat raw food", "C: Avoid hygiene"],
+      "answer": "A"
+    }
+  ]
+}

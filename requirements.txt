@@ -1,0 +1,7 @@
+streamlit==1.38.0
+transformers==4.44.2
+torch==2.4.1  # For PyTorch backend (install CPU version if no GPU: torch==2.4.1+cpu)
+googletrans==4.0.0-rc1  # For translation (Odia support)
+sentencepiece==0.2.0  # For tokenizers
+numpy==1.26.4  # For any array handling in predictions
+emoji==2.12.1  # For sidebar icons
